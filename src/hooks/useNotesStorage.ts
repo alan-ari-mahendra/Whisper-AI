@@ -20,6 +20,7 @@ export function useNotesStorage(clientId: string) {
     try {
       const stored = localStorage.getItem(storageKey);
       if (stored) {
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         const parsedNotes = JSON.parse(stored).map((note: any) => ({
           ...note,
           timestamp: new Date(note.timestamp),

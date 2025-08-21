@@ -2,15 +2,6 @@
 
 import { useState } from "react";
 
-interface TranscriptionResult {
-  text: string;
-  success: boolean;
-}
-
-interface TranscriptionError {
-  error: string;
-}
-
 export function useTranscription() {
   const [isTranscribing, setIsTranscribing] = useState(false);
   const [transcriptionError, setTranscriptionError] = useState<string | null>(
