@@ -60,6 +60,14 @@ const mockClients = [
     phone: "(555) 567-8901",
     email: "lisa.anderson@email.com",
   },
+  {
+    id: "user-006",
+    firstName: "Mahina",
+    lastName: "HANA",
+    dateOfBirth: "1999-09-18",
+    phone: "(555) 567-8999",
+    email: "mahina@hanabrave.com",
+  },
 ];
 
 interface Client {
